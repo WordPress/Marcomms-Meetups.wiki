@@ -18,3 +18,5 @@ Every week, we highlight online WordPress meetups (currently only those in Engli
 6. Once you're done, save it by clicking "Update Comment" and move it to the Done column. Do not close the issue. In the issue comments, @ mention one of the task owners and they will leave any comments/edits and publish it on Sunday evening or Monday morning. 
 
 This task is done weekly and should be submitted by Friday 8.00pm UTC. 
+
+**Note**: in the past we used [this sheet](https://docs.google.com/spreadsheets/d/1a72_WOHKQVEsaIWh08aCVgmyd5TrYWMEliqL3UyZ290/edit?usp=sharing) to copy over information about the Meetups that were selected for roundup and promotions. This was especially useful when we had large groups of peiple contributing to this task. We currently have very few people on this task which made the spreadsheet process a bit cumbersome. It has not been updated in a while, with everything going directly into the GitHub issues. 
