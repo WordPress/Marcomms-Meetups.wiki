@@ -19,7 +19,7 @@ Every week, we highlight online WordPress meetups (currently only those in Engli
 
 This task is done weekly and should be submitted by Friday 8.00pm UTC. 
 
-**Note**: in the past we used [this sheet](https://docs.google.com/spreadsheets/d/1a72_WOHKQVEsaIWh08aCVgmyd5TrYWMEliqL3UyZ290/edit?usp=sharing) to copy over information about the Meetups that were selected for roundup and promotions. This was especially useful when we had large groups of peiple contributing to this task. We currently have very few people on this task which made the spreadsheet process a bit cumbersome. It has not been updated in a while, with everything going directly into the GitHub issues. 
+**Note**: in the past we used [this sheet](https://docs.google.com/spreadsheets/d/1a72_WOHKQVEsaIWh08aCVgmyd5TrYWMEliqL3UyZ290/edit?usp=sharing) to copy over information about the Meetups that were selected for roundup and promotions. This was especially useful when we had large groups of volunteers contributing to this task. We currently have very few people on this task and are mostly focused on LinkedIn which made the spreadsheet process a bit cumbersome. It has not been updated in a while, with everything going directly into the GitHub issues. 
 
 **Where do we need help?**
 * Contributors to help identify and shortlist Meetups for the LinkedIn roundup, with a weekly commitment
